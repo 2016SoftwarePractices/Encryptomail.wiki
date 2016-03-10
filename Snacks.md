@@ -5,6 +5,8 @@ Snacks are delicious, as well as an important part of every developers arsenal. 
 * Traditional style
 
 ## Sweet snacks
+Meiji Yan Yan - Strawberry
+Pocky Sticks
 ### Candy
 ### Cake
 ### Pi
