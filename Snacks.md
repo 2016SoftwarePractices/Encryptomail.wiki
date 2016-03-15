@@ -3,8 +3,11 @@ Snacks are delicious, as well as an important part of every developers arsenal. 
 ### Potato chips
 * Kettle-style
 * Traditional style
+
 ### Nuts
+
 Nuts are a healthy alternative to chips
+
 * Pistachio nuts
 * Peanuts
 * Almonds
