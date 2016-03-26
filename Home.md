@@ -6,17 +6,31 @@ This wiki document describes the decisions made and tools used during the agile 
 
 **Discord**
 
+This web-based chat application was selected for our inter-group communication.  The free service works great for text chat.  It easily accepts images and links as well.  The mobile app is just as easy to use.  Discord also offers voice chat also, but has not been used by our group.
+
 **Trello**
+
+Trello was selected as our project management tool.  The free service is very easy to use, and also has an accompanying mobile app.  Trello helped our group keep track of who was working on what. The boards and cards documented tasks that needed to be completed for each sprint.
 
 **Github**
 
+Github is our go-to for a web-based code repository.  Free for open-source projects, it is a central place to hold our source code.  It worked great through the whole build process, and provides neat features like this wiki.
+
 **Rails Installer**
+
+This tool helped our group in getting everything setup for writing our Ruby On Rails project.  Because many different operating systems were being used across our group, this tool helped everyone get coding.
 
 **Cloud9**
 
+This online code editor was used by many of our group members to write our Ruby On Rails project.  This cloud-based tool is easy to start using.  Special care had to be given to some commands that are specific to Cloud9.  One example is starting a Rails app: <rails s -b $IP -p $PORT>, rather than <rails server>.
+
 **Mailvelope**
 
+This OpenPGP application was used by every group member when we began our project to create our personal public/private keys.  It is a great tool for creating key pairs.  It also offers extensions for Chrome and Firefox browsers.
+
 **Google Docs**
+
+Google Docs is a very useful free cloud-based tool that we used for our documents and presentations.
 
 **Postfix**
 
