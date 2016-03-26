@@ -30,14 +30,24 @@ This OpenPGP application was used by every group member when we began our projec
 
 **Google Docs**
 
-Google Docs is a very useful free cloud-based tool that we used for our documents and presentations.
+Google Docs is a very useful free cloud-based tool that we used for our documents and presentations.  Because of its cloud functionality it was easy to collaborate when we were working on our requirement documents or in-class presentations.
+
+**Devise**
+
+This Ruby gem was selected for our application's authentication.  Encrytomail uses it to create, delete, and verify users with email verification.
+
+**Cancan**
+
+This Ruby gem was researched to handle our authorization.  After researching it, we found it to be too complex for our implementation.
+
+**Factory Girl**
+
+This testing framework was researched to work with our Ruby On Rails project.  After learning more about it, Factory Girl was not a good fit for our testing needs and was abandoned.
+
+**MongoDB**
+
+We decided to escape the traditional database model and go with a NoSQL database.  This document-oriented database was a great fit for our project and its focus on object-orientation.
 
 **Postfix**
 
 **GPGme**
-
-**Devise**
-
-**Cancan**
-
-**Factory Girl**
