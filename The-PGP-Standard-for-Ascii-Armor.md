@@ -1,0 +1,1 @@
+[Ascii armor headers](https://tools.ietf.org/html/rfc4880#section-6.2)
