@@ -1,3 +1,4 @@
+```
 This guide was written for and used for
 Virtualbox v5.0.14
 Virtualbox v5.0.16
@@ -31,3 +32,4 @@ Notes:
 You may get a "Permission denied error", to fix this follow the instructions on https://help.github.com/articles/error-agent-admitted-failure-to-sign/
 TLDR; you need to add your newly generated SSH key to your ssh agent by running ssh-add
 -- When running the rails server, if it is intended to be connected to from outside, use `rails s -b 0.0.0.0` to bind it to the current machine's ip address, instead of just localhost.
+```
