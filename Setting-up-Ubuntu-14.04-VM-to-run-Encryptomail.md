@@ -18,12 +18,17 @@ http://www.ubuntu.com/download
 Insert the iso into the VM's virtual CD/DVD drive, and boot the machine, and install Ubuntu with default settings.
 
 After that, eject the install media from the virtual drive, and reboot the machine.
-After it is up, and you have logged in, at the top menu, select Devices->Insert Guest Additions CD Image
+After it is up, and you have logged in,
+  at the top menu, select Devices->Insert Guest Additions CD Image
 
-If an autorun prompt pops up, click the bottom right button, 'Run'
-If no autorun thing pops up, open up the 'files' application, navigate to the CD/DVD drive, and there should be a button in the top right of the window for 'Install Software'
+If an autorun prompt pops up, 
+  click the bottom right button, 'Run'
+If no autorun thing pops up, 
+  open up the 'files' application, 
+  navigate to the CD/DVD drive, 
+  click the 'Install Software' button in the top right
 
-Then, a number of guides show step by step how to set up ruby, rails, and mongodb on ubuntu
+Then, we used few guides that show step by step how to set up ruby, rails, and mongodb on ubuntu
 Set up Ruby/Node/Rails on ubuntu: https://gorails.com/setup/ubuntu/14.04
 Set up mongoDB on ubuntu: https://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/
 
