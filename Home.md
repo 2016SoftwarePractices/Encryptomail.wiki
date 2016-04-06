@@ -6,7 +6,7 @@ This wiki document describes the decisions made and tools used during the agile 
 
 **Discord**
 
-This web-based chat application was selected for our inter-group communication.  The free service works great for text chat.  It easily accepts images and links as well.  The mobile app is just as easy to use.  Discord also offers voice chat also, but has not been used by our group.
+This web-based chat application was selected for our inter-group communication.  The free service works great for text chat.  It easily accepts images and links as well.  The mobile app is just as easy to use.  Discord also offers voice chat, but has not been used by our group.
 
 **Trello**
 
