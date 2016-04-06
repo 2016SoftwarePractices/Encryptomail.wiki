@@ -1,6 +1,6 @@
 Encryptomail was born from a group project in the Spring 2016 Software Engineering Practices course at Metropolitan State University of Denver.  The professor, Steven Beaty, offered multiple projects to complete during the semester- one of them being an encrypted group email relay.  The development group includes:  Ross Baldwin, Jon Cohen, Jon Cornwell, Tucker Cross, Eddy Cruz, Jacob Fisher, Luke Fisher, and Jeff Lazerus.  
 
-**Overview**
+****Overview****
 
 This wiki document describes the decisions made and tools used during the agile software development process.
 
@@ -50,4 +50,12 @@ We decided to escape the traditional database model and go with a NoSQL database
 
 **Postfix**
 
-**GPGme**
+This open-source mail transfer agent was selected to handle our email application traffic.
+
+**GPGME**
+
+GnuPG Made Easy is a supporting cryptography library for our email application.
+
+**Materialize**
+
+This design language, created by Google, was selected to assist in sprucing up Encryptomail's web pages- giving the pages a consistent look and feel between browser and mobile portals.
