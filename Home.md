@@ -22,7 +22,7 @@ This tool helped our group in getting everything setup for writing our Ruby On R
 
 **Cloud9**
 
-This online code editor was used by many of our group members to write our Ruby On Rails project.  This cloud-based tool is easy to start using.  Special care had to be given to some commands that are specific to Cloud9.  One example is starting a Rails app: <rails s -b $IP -p $PORT>, rather than <rails server>.
+This online code editor was used by many of our group members to write our Ruby On Rails project.  This cloud-based tool is easy to start using.  Special care had to be given to some commands that are specific to Cloud9.  One example is starting a Rails app: "<rails s -b $IP -p $PORT>", rather than "<rails server>".
 
 **Mailvelope**
 
